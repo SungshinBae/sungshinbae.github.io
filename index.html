@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sungshin (Luna) Bae</title>
+<meta name="description" content="Sungshin (Luna) Bae, PhD Candidate in Criminology at Monash University. Research on technology-facilitated gender-based violence, coercive control and surveillance in Australia and South Korea.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  plain and calm: a scholar's page read by hiring panels, journalists and policy staff
+   IDEA   a law-review page: serif titles, fine rules, quiet lists
+   PICTURE the portrait, left of the name
+   COLOUR white only, ink, slate links #2e6f8e, one small red mark
+   TYPE   Source Serif 4 600 for titles + Inter for text
+   LAYOUT laptop: nav, portrait + name, then sections in two columns; phone: stacked */
+:root{color-scheme:light;--bg:#ffffff;--ink:#121212;--muted:#555f68;--link:#2e6f8e;--rule:#e2e6e9;--red:#e3120b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:2px}
+a:hover{color:var(--red)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+header.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);padding:0 max(5vw,16px)}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+.brand{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:19px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand::before{content:"";width:10px;height:22px;background:var(--red)}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 0;display:inline-block}
+.nav ul a:hover{color:var(--red)}
+.hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(30px,4vw,42px)}
+.role{font-size:18px;margin:14px 0 0;color:var(--ink)}
+.role span{color:var(--muted)}
+.lede{max-width:62ch;margin:18px 0 0;color:var(--muted);font-size:17px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--rule);border-radius:6px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;background:var(--bg)}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+.btn.primary{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn:hover{border-color:var(--link);color:var(--link)}
+.btn.primary:hover{background:var(--link);border-color:var(--link);color:#fff}
+.portrait{width:clamp(140px,15vw,190px);aspect-ratio:4/5;border-radius:6px;background:#f3f5f7;display:grid;place-items:center;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait b{font-family:"Source Serif 4",Georgia,serif;font-size:44px;color:var(--muted);font-weight:600}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--ink);padding-top:14px;margin-bottom:24px}
+.sec-head h2{font-size:clamp(22px,2.6vw,28px)}
+.sec-head p{margin:0;color:var(--muted);font-size:15px}
+.about{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.about p{margin:0 0 14px;font-size:17px;max-width:66ch}
+.facts{border-left:1px solid var(--rule);padding:4px 0 4px 24px;margin:0;align-self:start}
+.facts dt{font-size:13px;color:var(--muted);margin-top:14px}
+.facts dt:first-child{margin-top:0}
+.facts dd{margin:2px 0 0;font-size:15px}
+.rail-wrap{position:relative}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.card{flex:0 0 clamp(260px,31%,360px);scroll-snap-align:start;border:1px solid var(--rule);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.card time{font-size:14px;color:var(--muted);white-space:nowrap}
+.tag{display:inline-block;font-size:13px;font-weight:500;padding:1px 9px;border-radius:99px;border:1px solid var(--rule);color:var(--muted);white-space:nowrap}
+.tag.red{border-color:var(--rule);color:var(--red)}
+.card h3{font-size:17px;line-height:1.3}
+.card p{margin:0;font-size:15px;color:var(--muted)}
+.rail-ctl{display:flex;gap:8px}
+.rail-ctl button{width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.rail-ctl button:hover{border-color:var(--red);color:var(--red)}
+.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.area{border:1px solid var(--rule);border-radius:6px}
+.area div.txt{padding:20px 22px}
+.area h3{font-size:19px;margin-bottom:8px}
+.area p{margin:0 0 12px;color:var(--muted)}
+.area .tags{display:flex;flex-wrap:wrap;gap:6px}
+.pubs h3{font-family:Inter,system-ui,sans-serif;font-size:15px;font-weight:600;letter-spacing:0;margin:30px 0 10px;color:var(--muted)}
+.pubs h3:first-child{margin-top:0}
+.pubs ol{list-style:none;margin:0;padding:0}
+.pubs li{padding:12px 0;border-bottom:1px solid var(--rule);padding-left:1.4em;text-indent:-1.4em}
+.pubs li .tag{text-indent:0;margin-left:6px;font-size:12px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.rows b{font-weight:600}
+.rows .when{color:var(--muted);font-size:14px;white-space:nowrap;text-align:right}
+.rows .amt{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;font-weight:600}
+.rows .sub{grid-column:1/-1;color:var(--muted);font-size:15px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--muted);padding:8px 10px 8px 0;border-bottom:2px solid var(--ink)}
+td{padding:10px 10px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td.n{white-space:nowrap}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:14px;margin:22px 0}
+.stat div{border-top:1px solid var(--rule);padding:12px 0 0}
+.stat strong{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:26px;line-height:1.1;color:var(--ink)}
+.stat span{font-size:14px;color:var(--muted)}
+blockquote{margin:0;padding:4px 0 4px 18px;border-left:2px solid var(--rule);font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.45}
+blockquote cite{display:block;margin-top:8px;font:14px Inter,system-ui,sans-serif;color:var(--muted);font-style:normal}
+ul.plain{margin:0;padding-left:1.1em}
+ul.plain li{margin:6px 0}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--muted);border-top:1px solid var(--rule)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+@media(max-width:860px){.areas,.two,.about{grid-template-columns:minmax(0,1fr)}.facts{border-left:0;border-top:1px solid var(--rule);padding:18px 0 0}}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.portrait{width:120px}.nav ul{margin-left:0;gap:0 14px;padding-bottom:6px}.card{flex-basis:82%}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--muted)}.rows li{grid-template-columns:minmax(0,1fr)}.rows .when,.rows .amt{text-align:left}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Luna Bae</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#talks">Talks</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#experience">Experience</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="band">
+  <div class="wrap hero">
+    <!-- To add a photo: save it as photo.jpg next to this file, then replace <b>LB</b> with <img src="photo.jpg" alt="Luna Bae"> -->
+    <div class="portrait"><b>LB</b></div>
+    <div>
+      <h1>Sungshin (Luna) Bae</h1>
+      <p class="role"><strong>PhD Candidate in Criminology</strong>, Monash University <span>· thesis submission January 2027</span></p>
+      <p class="lede">I research technology-facilitated gender-based violence, coercive control and surveillance, and how criminal law in Australia and South Korea can recognise and prove them.</p>
+      <div class="links">
+        <!-- Put the CV PDF in the same folder as this file and name it cv.pdf -->
+        <a class="btn primary" href="cv.pdf"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h8"/></svg>CV (PDF)</a>
+        <a class="btn" href="mailto:sungshin.bae@monash.edu"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+        <a class="btn" href="https://orcid.org/0009-0005-1022-6999"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 8v8M12 8h2a4 4 0 0 1 0 8h-2z"/></svg>ORCID</a>
+        <a class="btn" href="https://cevaw.org/cevaw_people/sungshin-luna-bae/"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>CEVAW profile</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <div class="sec-head"><h2>About</h2></div>
+      <p>Luna Bae is a PhD candidate in Criminology at Monash University and is affiliated with the ARC Centre of Excellence for the Elimination of Violence Against Women (CEVAW). Her doctoral project, <em>Digital Entrapment: Surveillance, Coercive Control and Criminal Proof in Highly Digitised South Korea</em>, is supervised by Distinguished Professor Asher Flynn and Dr Emma Quilty.</p>
+      <p>Before her PhD she spent more than a decade in gender and justice policy in South Korea. As Senior Legal and Policy Advisor at the Supreme Prosecutors' Office (currently on study leave), she led nationwide victim-centred investigation and prosecution guidance across 65 prosecutors' offices and a gender impact assessment of 270 internal directives that produced about 40 amendments.</p>
+      <p>Her public writing on South Korea's deepfake abuse crisis in <em>The Conversation</em> was the most-read Monash article from January 2024 to June 2025 and is cited by the OECD.</p>
+    </div>
+    <dl class="facts">
+      <dt>Current</dt><dd>PhD Candidate, Monash University (2024 to 2027)<br>Research Assistant &amp; Legal Researcher, Gender Legislative Index Lab, UTS Faculty of Law</dd>
+      <dt>Education</dt><dd>LL.M., University of Connecticut School of Law<br>M.A. Women's Studies, Ewha Womans University<br>B.A. Law, Sungshin Women's University</dd>
+      <dt>Languages</dt><dd>English and Korean</dd>
+      <dt>Based in</dt><dd>Melbourne, Australia</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="news" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Recent news</h2>
+      <div class="rail-ctl"><button type="button" id="prev" aria-label="Previous news">‹</button><button type="button" id="next" aria-label="Next news">›</button></div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Recent news">
+      <article class="card"><time>Oct 2026</time><div><span class="tag red">Appointment</span></div><h3>Inaugural HDR Visiting Scholar, UTS Faculty of Law</h3><p>Competitively selected for the AI, Gender and Law program, with an invited talk on digital entrapment and legal recognition.</p></article>
+      <article class="card"><time>Aug 2026</time><div><span class="tag">Invited talk</span></div><h3>UNSW Law &amp; Justice</h3><p>"South Korea's Response to Deepfake Image-Based Sexual Abuse", Public Interest Law &amp; Tech Initiative workshop.</p></article>
+      <article class="card"><time>Jul 2026</time><div><span class="tag">Policy</span></div><h3>Expert contributor to the World Bank</h3><p>Legal analysis of South Korean gender equality, domestic and family law for the <em>Women, Business and the Law</em> report.</p></article>
+      <article class="card"><time>Jun 2026</time><div><span class="tag">Invited talk</span></div><h3>NO MORE Global Tech Summit 2026</h3><p>"When AI Harms and Helps: South Korea and Deepfake Image-Based Sexual Abuse", with the United Nations and the NO MORE Foundation.</p></article>
+      <article class="card"><time>Jun 2026</time><div><span class="tag red">Grant</span></div><h3>Co-Investigator, KICJ commissioned study</h3><p>Leading the Australian legal and policy analysis in a comparative study of intimate partner violence law reform (U.S., Australia, Germany).</p></article>
+      <article class="card"><time>2026</time><div><span class="tag red">Publication</span></div><h3>Two articles in press</h3><p>In <em>Surveillance &amp; Society</em> and <em>Current Issues in Criminal Justice</em>, both SJR Q1.</p></article>
+      <article class="card"><time>Feb 2026</time><div><span class="tag">Media</span></div><h3>Interviewed by Hankyoreh</h3><p>On how even sharing a KakaoTalk account can intensify control in intimate relationships.</p></article>
+      <article class="card"><time>Dec 2025</time><div><span class="tag">Keynote</span></div><h3>Faculty of Law, The University of Hong Kong</h3><p>"After the Nth Room: South Korea's Legal, Policy and Institutional Responses to Technology-Facilitated Abuse".</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="research" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>Research</h2><p>Comparative work across Australia and South Korea</p></div>
+    <div class="areas">
+      <article class="area"><div class="txt"><h3>Digital entrapment and coercive control</h3><p>How everyday digital and platform infrastructures sustain coercive control in intimate relationships, and why separation does not end it.</p><div class="tags"><span class="tag">Coercive control</span><span class="tag">Surveillance</span><span class="tag">Platforms</span></div></div></article>
+      <article class="area"><div class="txt"><h3>AI, deepfakes and gendered harm</h3><p>Sexualised deepfake abuse, including non-explicit AI-fabricated intimacy, and how law and policy in Australia and South Korea respond.</p><div class="tags"><span class="tag">AI, gender &amp; law</span><span class="tag">Image-based abuse</span></div></div></article>
+      <article class="area"><div class="txt"><h3>From digital records to criminal proof</h3><p>How evidence of technology-facilitated abuse moves from phones and accounts into courtrooms, and where it fails to become proof.</p><div class="tags"><span class="tag">Criminal justice</span><span class="tag">Evidence</span><span class="tag">Prosecution</span></div></div></article>
+      <article class="area"><div class="txt"><h3>Comparative law and policy</h3><p>Australia–Korea responses to technology-facilitated gender-based violence, built with governments, police and frontline services in both countries.</p><div class="tags"><span class="tag">Comparative law</span><span class="tag">Policy</span><span class="tag">Australia · Korea</span></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="publications" style="padding-top:0">
+  <div class="wrap pubs">
+    <div class="sec-head"><h2>Publications</h2><p>Full list in the <a href="cv.pdf">CV</a></p></div>
+    <h3>Journal articles, published or accepted</h3>
+    <ol>
+      <li><b>Bae, S.</b> (in press). Digital Entrapment: How Everyday Digital Infrastructures Sustain Coercive Control in Digitally Saturated South Korea. <em>Surveillance &amp; Society</em>.<span class="tag">SJR Q1</span></li>
+      <li><b>Bae, S.</b> (in press). AI-Fabricated Intimacy: Recognising Non-Explicit Sexualised Deepfake Abuse in Australia. <em>Current Issues in Criminal Justice</em>.<span class="tag">SJR Q1</span></li>
+      <li><b>Bae, S.</b> (2025). Invisible Entrapment: Stalking as Technology-Facilitated Coercive Control. <em>The Women's Studies</em>, 124(1), 29–53. In Korean.<span class="tag">KCI</span></li>
+      <li><b>Bae, S.</b> (2019). Women's Depression and Their Choice Not to Be Depressed: A Discourse Analysis of Gendered Self-Management in the Neoliberal Era. <em>Journal of Korean Women's Studies</em>, 35(4), 69–97. In Korean.<span class="tag">KCI</span></li>
+    </ol>
+    <h3>Under review</h3>
+    <ol>
+      <li><b>Bae, S.</b>, Harris, B., Flynn, A., &amp; Cho, E. The Fragility of Separation: Coercive Control and the Platform Infrastructures of Everyday Life. <em>Journal of Gender-Based Violence</em>, special issue celebrating Evan Stark's legacy. Revised and resubmitted.<span class="tag">Scopus Q1</span></li>
+      <li><b>Bae, S.</b>, &amp; Flynn, A. Evidencing Technology-Facilitated Abuse: From Digital Records to Establishing Criminal Proof in South Korea. <em>Journal of Criminology</em>.<span class="tag">SJR Q1</span></li>
+      <li>Harris, B., &amp; <b>Bae, S.</b> AI and Technology-Facilitated Violence. In <em>Artificial Intelligence and Online Violence</em>. Oxford University Press. Invited chapter.</li>
+    </ol>
+    <h3>Public writing</h3>
+    <ol>
+      <li><b>Bae, S.</b> (2025). The Paradox of Digital Safety: Deepfakes, AI and Gendered Risk in South Korea. <em>Monash Lens</em>.</li>
+      <li><b>Bae, S.</b> (2024). AI Is Fuelling a Deepfake Porn Crisis in South Korea. What's Behind It, and How Can It Be Fixed? <em>The Conversation</em>. Most-read Monash article, Jan 2024 to Jun 2025; cited in OECD (2025); republished by Asia Times, Tech Xplore and La Tercera.</li>
+      <li><b>Bae, S.</b>, &amp; Cho, H. E. (2024). The Fault Lines in Korea's Domestic Violence Laws. <em>Asialink</em>, University of Melbourne.</li>
+    </ol>
+    <h3>Professional training publications</h3>
+    <ol>
+      <li><b>Bae, S.</b> (2022). Gender equality. Sole-authored chapters in three official training textbooks for prosecutors and justice officials. Institute of Justice, Ministry of Justice, South Korea.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap two">
+    <div id="grants">
+      <div class="sec-head"><h2>Grants and funding</h2></div>
+      <ul class="rows">
+        <li><b>Chief Investigator, Australian Government DFAT</b><span class="amt">AUD 48,950</span><span class="sub">Connecting for AI-Driven Digital Safety: Australia–Korea Responses to TFGBV. Australia-Korea Foundation, 2025–2026. Six Korean partner institutions; workshops with ANZPAA, WESNET, Victoria Police and ANROWS.</span></li>
+        <li><b>Co-Investigator, Korean Institute of Criminology and Justice</b><span class="amt">AUD 20,000</span><span class="sub">Comparative study of intimate partner violence and legal-system reform, Jun–Nov 2026.</span></li>
+        <li><b>Inaugural HDR Visiting Scholar, UTS Faculty of Law</b><span class="amt">AUD 3,000</span><span class="sub">AI, Gender and Law program, Oct–Nov 2026.</span></li>
+        <li><b>Monash Graduate Scholarship</b><span class="amt">AUD 150,000</span><span class="sub">Doctoral stipend, 2024–2027.</span></li>
+        <li><b>Monash International Tuition Scholarship</b><span class="amt">AUD 160,000</span><span class="sub">Full tuition waiver, 2024–2027.</span></li>
+      </ul>
+    </div>
+    <div id="talks">
+      <div class="sec-head"><h2>Talks</h2><p>Selected</p></div>
+      <ul class="rows">
+        <li><b>IAFFE Annual Conference, Japan</b><span class="when">2027</span><span class="sub">Invited roundtable panellist, "Digital Violence, Collective Resistance", invited by Friedrich-Ebert-Stiftung.</span></li>
+        <li><b>UTS Faculty of Law</b><span class="when">Oct 2026</span><span class="sub">"Digital Entrapment: Coercive Control, Everyday Technologies and Legal Recognition".</span></li>
+        <li><b>UNSW Law &amp; Justice</b><span class="when">Aug 2026</span><span class="sub">"South Korea's Response to Deepfake Image-Based Sexual Abuse".</span></li>
+        <li><b>NO MORE Global Tech Summit (UN)</b><span class="when">Jun 2026</span><span class="sub">"When AI Harms and Helps".</span></li>
+        <li><b>Korea University, Human Rights and Gender Equity Centre</b><span class="when">Jun 2026</span><span class="sub">"Digital Infrastructures and Gender-Based Violence".</span></li>
+        <li><b>The University of Hong Kong, Faculty of Law</b><span class="when">Dec 2025</span><span class="sub">Keynote, "After the Nth Room".</span></li>
+        <li><b>ANZSOC Conference, QUT</b><span class="when">Dec 2025</span><span class="sub">"AI-Driven Surveillance and Intimate Partner Violence in South Korea".</span></li>
+        <li><b>KSAA Conference, ANU</b><span class="when">Dec 2025</span><span class="sub">"Safety or Surveillance? Gendered Logics of Women's Safety Policies in South Korea".</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="teaching" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>Teaching</h2><p>Sessional Academic, Monash University and Swinburne University of Technology</p></div>
+    <div class="two">
+      <div>
+        <div class="scroll">
+          <table class="stack">
+            <thead><tr><th>Unit</th><th>University</th><th>Term</th></tr></thead>
+            <tbody>
+              <tr><td>ATS2456 Cybercrime and Cybersecurity</td><td>Monash</td><td class="n">2026 S2</td></tr>
+              <tr><td>ATS3004 Crime, Risk and Security</td><td>Monash</td><td class="n">2025 S2</td></tr>
+              <tr><td>ATS1365 Introduction to Sociology</td><td>Monash</td><td class="n">2025 S1</td></tr>
+              <tr><td>ATS1422 Crime Prevention and Crime Control</td><td>Monash</td><td class="n">2025 S1</td></tr>
+              <tr><td>CRI10002 Fundamentals of Criminology</td><td>Swinburne</td><td class="n">2025 TP3</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="color:var(--muted);font-size:15px;margin-top:18px">Also Prosecutor Trainer at the Institute of Justice, Ministry of Justice, South Korea (2019–2024): eight courses on gender-based violence, victim-centred prosecution and technology-facilitated sexual violence.</p>
+      </div>
+      <div>
+        <div class="stat" style="margin-top:0">
+          <div><strong>9.8 / 10</strong><span>Swinburne student ratings across all four teaching dimensions, 2025</span></div>
+          <div><strong>High</strong><span>Monash SETU overall rating, 2025</span></div>
+        </div>
+        <blockquote>"Detailed and educative" marking and tutoring, and an "enthusiastic, friendly and educative" learning environment.<cite>Monash unit coordinators</cite></blockquote>
+        <p style="color:var(--muted);font-size:15px;margin-top:18px">Teaching areas: criminological theory, victimology and restorative justice, criminal justice systems, cybercrime, gendered violence and justice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="experience" style="padding-top:0">
+  <div class="wrap two">
+    <div>
+      <div class="sec-head"><h2>Experience</h2></div>
+      <ul class="rows">
+        <li><b>Senior Legal and Policy Advisor (Gender and Justice)</b><span class="when">2019 – now</span><span class="sub">Supreme Prosecutors' Office, South Korea (on study leave). Led reform of the legal concept of "sexual shame" in sexual violence cases, changing prosecutorial guidance and sentencing practice.</span></li>
+        <li><b>Gender Equality Policy Specialist</b><span class="when">2016 – 2019</span><span class="sub">Seoul Metropolitan Government. Gender equality policy across Seoul's 25 local government areas.</span></li>
+        <li><b>Researcher</b><span class="when">2013 – 2015</span><span class="sub">Korean Institute for Gender Equality Promotion and Education.</span></li>
+        <li><b>Research Assistant &amp; Legal Researcher</b><span class="when">2026 – now</span><span class="sub">Gender Legislative Index Research Lab, UTS Faculty of Law.</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="sec-head"><h2>Service and recognition</h2></div>
+      <ul class="rows">
+        <li><b>Ministerial Award for Outstanding Contribution to the Prevention of Violence against Women</b><span class="when">2018</span><span class="sub">Minister of Gender Equality and Family, Republic of Korea.</span></li>
+        <li><b>Peer reviewer</b><span class="when">2026 – now</span><span class="sub"><em>Journal of Gender-Based Violence</em>; <em>Current Issues in Criminal Justice</em>.</span></li>
+        <li><b>Media</b><span class="when">2025 – 2026</span><span class="sub">Expert commentary in Hankyoreh, The Korea Bizwire and <em>The Reality of Porn</em> podcast.</span></li>
+        <li><b>Memberships</b><span class="when"></span><span class="sub">BSC, Surveillance Studies Network, Law and Society Association, ANZSOC, TASA, KSAA.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Sungshin (Luna) Bae</span><span>sungshin.bae@monash.edu · Melbourne</span></div>
+</footer>
+
+<script>
+{
+  const rail = document.getElementById('rail');
+  const step = () => (rail.querySelector('.card')?.offsetWidth || 300) + 16;
+  document.getElementById('prev').addEventListener('click', () => rail.scrollBy({left: -step(), behavior: 'smooth'}));
+  document.getElementById('next').addEventListener('click', () => rail.scrollBy({left: step(), behavior: 'smooth'}));
+  rail.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); rail.scrollBy({left: step(), behavior: 'smooth'}); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); rail.scrollBy({left: -step(), behavior: 'smooth'}); }
+  });
+
+}
+</script>
+</body>
+</html>
