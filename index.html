@@ -125,15 +125,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 
 <section class="band">
   <div class="wrap hero">
-    <!-- To add a photo: save it as photo.jpg next to this file, then replace <b>LB</b> with <img src="photo.jpg" alt="Luna Bae"> -->
-    <div class="portrait"><b>LB</b></div>
+    <!-- Photo: profile.png in the same folder as this file. File names are case-sensitive. -->
+    <div class="portrait"><img src="profile.png" alt="Sungshin (Luna) Bae" id="photo"></div>
     <div>
       <h1>Sungshin (Luna) Bae</h1>
       <p class="role"><strong>PhD Candidate in Criminology</strong>, Monash University <span>· thesis submission January 2027</span></p>
       <p class="lede">I research technology-facilitated gender-based violence, coercive control and surveillance, and how criminal law in Australia and South Korea can recognise and prove them.</p>
       <div class="links">
-        <!-- Put the CV PDF in the same folder as this file and name it cv.pdf -->
-        <a class="btn primary" href="cv.pdf"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h8"/></svg>CV (PDF)</a>
+        <!-- CV: CV.pdf in the same folder as this file. File names are case-sensitive. -->
+        <a class="btn primary" href="CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h8"/></svg>CV (PDF)</a>
         <a class="btn" href="mailto:sungshin.bae@monash.edu"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
         <a class="btn" href="https://orcid.org/0009-0005-1022-6999"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 8v8M12 8h2a4 4 0 0 1 0 8h-2z"/></svg>ORCID</a>
         <a class="btn" href="https://cevaw.org/cevaw_people/sungshin-luna-bae/"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>CEVAW profile</a>
@@ -192,7 +192,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 
 <section class="band" id="publications" style="padding-top:0">
   <div class="wrap pubs">
-    <div class="sec-head"><h2>Publications</h2><p>Full list in the <a href="cv.pdf">CV</a></p></div>
+    <div class="sec-head"><h2>Publications</h2><p>Full list in the <a href="CV.pdf" target="_blank" rel="noopener">CV</a></p></div>
     <h3>Journal articles, published or accepted</h3>
     <ol>
       <li><b>Bae, S.</b> (in press). Digital Entrapment: How Everyday Digital Infrastructures Sustain Coercive Control in Digitally Saturated South Korea. <em>Surveillance &amp; Society</em>.<span class="tag">SJR Q1</span></li>
@@ -309,6 +309,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 
 <script>
 {
+  const photo = document.getElementById('photo');
+  const noPhoto = () => { photo.outerHTML = '<b>LB</b>'; };
+  if (photo.complete && !photo.naturalWidth) noPhoto(); else photo.addEventListener('error', noPhoto);
+
   const rail = document.getElementById('rail');
   const step = () => (rail.querySelector('.card')?.offsetWidth || 300) + 16;
   document.getElementById('prev').addEventListener('click', () => rail.scrollBy({left: -step(), behavior: 'smooth'}));
